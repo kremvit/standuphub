@@ -3772,5 +3772,36 @@
     "model": "gemini-3.6-flash",
     "verified": false,
     "finish_reason": "FinishReason.STOP"
+  },
+  "Майкл Віллена": {
+    "name": "Майкл Віллена",
+    "aliases": [],
+    "instagram": "",
+    "bio": "Майкл Віллена — американський стендап-комік азіатського походження, який виступає українською мовою та здобув популярність завдяки гумору про своє життя й адаптацію в Україні. Артист активно проводить благодійні стендап-тури містами країни, збираючи кошти на підтримку Збройних Сил України. У своїх комедійних номерах, виступах для проєктів «Standup School», «Comedy Shelter» та власному сольному концерті він самоіронічно розповідає про культурні відмінності між США й Україною, побутові ситуації та розмовний акцент.",
+    "sources": [
+      {
+        "title": "youtube.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4Ah5CVtzqTlNhW36Ly_ye-wLP78kpFWkr38d5FQUKFv3Io32Jd2o_aOjiLWetRxfPkDOcS4D3BEBjJ7A6170p6sVgCLQCovtA0e56M1QlLoD-4QwD3Doq61tRXtUUdQUp"
+      },
+      {
+        "title": "suspilne.media",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6QCky8CgOWdZEGrsQC3WiRoQbzgisvRTvxFf8KwQpyC9XDKfwhhSPEOmfaiceLvY8vgzZG3UBeLutgwqK0xpRJsUp-XOprBN0xoxY9wI7VvYxYMk8e3hwZVtyboh89kVn_siFSCSVO7cwfqfyUgvgX_Q3PnQChVnd8zooxf0TqwOOSq0KOGda8NWRbzHAo7M0QBzAc8J0iKes5Demwkn4RV3FUg=="
+      },
+      {
+        "title": "youtube.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoSVc7p6pHW5gsSPKEOfsf5u22uJXmYQttG0i3Ugr633Q2sMfqhUkPFJJNb9VlW9jmct8Yg2sVcQfuTHItHIbZdChHuVceZRC4PxjLHCg4latDhVtcQ22tDRHLePertXNV"
+      },
+      {
+        "title": "youtube.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEdaVtlOje-tvD7cKt1ypvJ6jxEHmVOxnrsWYVOXT2AtV_HMVsrc7UZp1QMP3d2SHCror93hFDOYN_wWU7JHl8aX-oYFRbES6mPQmRPr0QU-xvxDNggwemwd_RImFd59ut"
+      },
+      {
+        "title": "youtube.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqPZuD87f353A82Q-8jrqL07gjJjvCG5hzFDX2uh_hXedjeCxEpLQWXszUSYis-2HTdQJqBSWWQsYXIkmIyVJgtBNUSkrXq7Jg1862AR1LgPITEfvQUbE9gJq9dfVJh4Bz"
+      }
+    ],
+    "model": "gemini-3.6-flash",
+    "verified": false,
+    "finish_reason": "FinishReason.STOP"
   }
 }
