@@ -35,31 +35,15 @@
       "Віталій Кремінь"
     ],
     "instagram": "https://www.instagram.com/kremvit/",
-    "bio": "Віталік Кремінь — український стендап-комік та C++ розробник, відомий поєднанням гумору з темами з життя IT-сфери та повсякденності. Він є регулярним учасником комедійного проєкту Lviv City Stand Up та постійно виступає на YouTube-каналі «черепаХА», де випускає сольні номери й стендап-спешли. У своїх виступах комік жартує про геймінг, айтівські будні, побутові курйози, сучасний футбол та актуальні українські реалії.",
+    "bio": "Віталік Кремінь — український стендап-комік і C/C++ розробник, пов'язаний зі львівською спільнотою Lviv City Stand Up та YouTube-каналом «черепаХа». У своїх виступах він поєднує комедію з досвідом роботи в ІТ, а також бере участь у стендап-проєктах українською мовою. Кремінь створив StandUpHub — каталог українського стендапу, який збирає відео з YouTube та формує рейтинг коміків за статистикою переглядів. За матеріалом dev.ua, нині він проходить військову службу у Повітряних силах ЗСУ.",
     "sources": [
       {
-        "title": "dou.ua",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvEM2JwxEEDX9yPKcw7_DgiHgbdAisYJlNZSZMqxVRA5nMlEQ9MDacKPfLESw_qtsoNnpPC13l8KIC-XfdunG0ivzgL7S5dLDkK-PbAfPdRRTvCOYM8tQM0AG-fORt2YMhlIk="
+        "title": "dev.ua — Айтівець-стендапер Віталік Кремінь і StandUpHub",
+        "url": "https://dev.ua/news/standuphub-1788872101"
       },
       {
-        "title": "youtube.com",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKevtt63Q4Xls9QL9ioRXvtZkMuBqgXvxz05N4Ci0u3GRGMgitKSOSrnEt0LERVDhm84N-BvdFEQ5DZdyazTZX9Z8YXJJ_Mc2odh1CDdplHz1YDrCucK9LJMihyWLKaH0K"
-      },
-      {
-        "title": "uatube.net",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDvj1217tehLyo1fBj_tlLEPuHQIrRzKu0jD7nEWGtVT16WigQVsHFVmlbeEdHSNOhcWBSjHyCXQ-U9LQhDK222Yt__D2Ni1ujlpCM8O9r_KOE6A-BVgWnVfNsRof6YwR0f1nrZHYBQffQ"
-      },
-      {
-        "title": "youtube.com",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElGu72MPKgZ76Wz3MozeD94bR9qkVXNFLfIXcKE2rKXM-ex9gpeWCXzpSo9ClaIemJIF844UXV8zqziE9RGVw-zvSNmPwqrKzMSzlRZD8Xijij76DAZMJyNtn3OQgsUH_D"
-      },
-      {
-        "title": "youtube.com",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQET8g20jMrNGoUcPuia1BPW_gxV5SAPvoBOhrgv1yZC56fkCgf-rG2TWF0I7xYXtkaedSEZzGcuok-4_ce8S2wUIhkEdScrsbYkLcFqeSF7EIzPq21eKp2nKyZSrspZQL8Y"
-      },
-      {
-        "title": "youtube.com",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlc8nVAKTENz5A-mranSfnZ2huKNQd1q9wvlZogQWni_PpD-6K5rJi6G230fKBjDKvUATOYBQ4UQnmZisMTEKg2quyvwwrBEk0wxkVbPRhKNQOdYvoNVh0p_cYeeg5EIUC"
+        "title": "Lviv City Stand Up — Vitalik Kremin",
+        "url": "https://www.youtube.com/watch?v=WdEriPEMlgU"
       }
     ],
     "model": "gemini-3.6-flash",
